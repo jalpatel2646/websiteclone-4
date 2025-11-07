@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multivitamin & Nutrients | Ritual</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        color: #0b2254;
+    }
+
+    .offer-bar {
+        background-color: #0b2254;
+        color: white;
+        text-align: center;
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .offer-bar a {
+        color: white;
+        font-weight: bold;
+        text-decoration: underline;
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 5%;
+        background-color: #fff;
+    }
+
+    .nav-left {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .nav-left .menu {
+        font-weight: 600;
+    }
+
+    .nav-left .breadcrumb {
+        font-size: 13px;
+        color: #5066a0;
+        letter-spacing: 1px;
+    }
+
+    .nav-center {
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .nav-right {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        font-weight: 600;
+    }
+
+    .nav-right i {
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    .hero {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 5%;
+        flex-wrap: wrap;
+    }
+
+    .hero-text {
+        flex: 1;
+        max-width: 50%;
+    }
+
+    .hero-text h1 {
+        font-size: 56px;
+        font-weight: bold;
+    }
+
+    .hero-text p {
+        margin: 20px 0;
+        font-size: 18px;
+    }
+
+    .category-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .light-btn {
+        border: none;
+        background: #f3f5fa;
+        padding: 10px 20px;
+        border-radius: 30px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .active-btn {
+        background: #ffd700;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 30px;
+        font-weight: 600;
+    }
+
+    .hero-img img {
+        max-width: 400px;
+        border-radius: 10px;
+    }
+
+    .highlight {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: linear-gradient(to right, #fff, #fef8d9);
+        padding: 60px 5%;
+        flex-wrap: wrap;
+    }
+
+    .highlight-left img {
+        width: 350px;
+        border-radius: 12px;
+    }
+
+    .highlight-details {
+        margin-top: 10px;
+    }
+
+    .highlight-details .price {
+        font-weight: bold;
+    }
+
+    .highlight-right {
+        max-width: 45%;
+    }
+
+    .highlight-right h5 {
+        letter-spacing: 1px;
+        color: #5066a0;
+    }
+
+    .highlight-right h2 {
+        font-size: 30px;
+        margin: 10px 0;
+    }
+    .product-grid {
+        padding: 60px 5%;
+    }
+
+    .grid-text h5 {
+        color: #5066a0;
+        letter-spacing: 1px;
+    }
+
+    .grid-text h2 {
+        font-size: 30px;
+        margin: 15px 0;
+    }
+
+    .grid-items {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 40px;
+    }
+
+    .product-card {
+        background: #fff;
+        border-radius: 10px;
+        width: 300px;
+        text-align: center;
+    }
+
+    .product-card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .product-card h4 {
+        margin: 15px 0 5px;
+    }
+
+    .product-card .price {
+        font-weight: bold;
+    }
+
+    .product-card button {
+        margin: 15px 0 20px;
+        background: #f3f5fa;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 30px;
+        cursor: pointer;
+        font-weight: 600;
+    }
+
+    .product-card button:hover {
+        background: #ffd700;
+    }
+    @media (max-width: 768px) {
+        .hero {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .hero-text,
+        .hero-img {
+            max-width: 100%;
+        }
+
+        .highlight {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .highlight-right {
+            max-width: 100%;
+        }
+
+        .grid-items {
+            justify-content: center;
+        }
+    }
+</style>
+
+<body>
+
+    <div class="offer-bar">
+        Save 20% on any single item purchase and up to 35% on bundles.
+        <a href="#">Shop Bundles</a>
+    </div>
+
+    <header class="navbar">
+        <div class="nav-left">
+            <span class="menu">Menu</span>
+            <p class="breadcrumb">SHOP / DAILY HEALTH</p>
+        </div>
+        <div class="nav-center">Ritual</div>
+        <div class="nav-right">
+            <a href="#">Our Standards</a>
+            <i class="fa-regular fa-user"></i>
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Multivitamin & Nutrients</h1>
+            <p>Clean, vegan, backed by science. Formulated to meet our Made Traceable® standards, because every
+                ingredient counts.</p>
+            <div class="category-buttons">
+                <button class="light-btn">← All Daily Health</button>
+                <button class="active-btn">Multivitamin & Nutrients</button>
+                <button class="light-btn">Gut Health</button>
+                <button class="light-btn">Skin</button>
+                <button class="light-btn">Relaxation</button>
+                <button class="light-btn">Performance & Recovery</button>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="https://images.ctfassets.net/uuc5ok478nyh/7E0v6tTHHB2sOtaU0d5b5h/8b6730a50d031dd69e98c6f1c7a7d72d/PLP-Product-Tile-EFW18.jpg?w=2400&h=1384&q=90&fm=webp"
+                alt="Multivitamin Capsule">
+        </div>
+    </section>
+    <section class="highlight">
+        <div class="highlight-left">
+            <img src="videoframe_29204.png"
+                alt="Capsule Image">
+            <div class="highlight-details">
+                <h3>Multivitamin 18+</h3>
+                <p>Essential for Women</p>
+                <p class="price">£33</p>
+            </div>
+        </div>
+        <div class="highlight-right">
+            <h5>OUR PATENTED TECHNOLOGY</h5>
+            <h2>Designed for Optimal Absorption</h2>
+            <p>Delayed-release capsules are designed to dissolve later in the small intestine, an optimal place to
+                absorb nutrients.*</p>
+        </div>
+    </section>
+
+    <section class="product-grid">
+        <div class="grid-text">
+            <h5>FORMULATED FOR WOMEN</h5>
+            <h2>Fortify your foundational health, with key nutrients for women.*</h2>
+            <p>Meet our clinically-backed Essential for Women’s Multivitamin, and more.</p>
+        </div>
+
+        <div class="grid-items">
+            <div class="product-card">
+                <img src="https://images.ctfassets.net/uuc5ok478nyh/7uD7RugE7muUndiqsGrhU9/52b3c026918e7f2b664f09f253ccdfa4/PLP-Product-Tile-EPRE.jpg?w=2400&h=1384&q=90&fm=webp"
+                    alt="">
+                <h4>Prenatal Multivitamin</h4>
+                <p>Essential for Women</p>
+                <span class="price">£39</span>
+                <button>Add</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.ctfassets.net/uuc5ok478nyh/1YlU70nXc1WTjhyOC5oSMS/1c1af4a4616dd19628ce91cab642a883/PLP-Product-Tile-EPST.jpg?w=2400&h=1384&q=90&fm=webp"
+                    alt="">
+                <h4>Postnatal Multivitamin</h4>
+                <p>Essential for Women</p>
+                <span class="price">£39</span>
+                <button>Add</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.ctfassets.net/uuc5ok478nyh/55hV2XnViNf4fhPY7yDofO/32ec0c51fa403aad0f744a5bcc036f32/PLP-Product-Tile-EFW50.jpg?w=2400&h=1384&q=90&fm=webp"
+                    alt="">
+                <h4>Multivitamin 50+</h4>
+                <p>Essential for Women</p>
+                <span class="price">£39</span>
+                <button>Add</button>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

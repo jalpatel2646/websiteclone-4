@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ritual - Skin Health</title>
+    <link rel="stylesheet" href="skin.css">
+</head>
+<style>
+    /* Reset */
+    /* Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    /* Offer Bar */
+    .offer-bar {
+        background-color: #142C8E;
+        color: white;
+        text-align: center;
+        padding: 10px 0;
+        font-size: 14px;
+    }
+
+    .offer-bar a {
+        color: #fff;
+        text-decoration: underline;
+    }
+
+    /* Navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 60px;
+        background: white;
+        border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+        font-size: 28px;
+        font-weight: 700;
+        color: #142C8E;
+    }
+
+    .nav-left,
+    .nav-right a {
+        color: #142C8E;
+        font-weight: 500;
+    }
+
+    .nav-right .icons {
+        margin-left: 10px;
+        font-size: 18px;
+    }
+
+    /* Hero Section */
+    .hero {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 60px;
+    }
+
+    .hero-text {
+        flex: 1 1 40%;
+    }
+
+    .hero-image {
+        flex: 1 1 50%;
+        text-align: center;
+    }
+
+    .hero-image img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .hero-text h1 {
+        font-size: 60px;
+        color: #142C8E;
+        margin: 20px 0;
+    }
+
+    .hero-text .breadcrumb {
+        color: #8090C8;
+        text-transform: uppercase;
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .hero-text .subtext {
+        font-size: 18px;
+        color: #333;
+        margin-bottom: 20px;
+        line-height: 1.5;
+    }
+
+    /* Category Buttons */
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .tags button {
+        border: none;
+        background: #f2f4ff;
+        color: #142C8E;
+        padding: 10px 16px;
+        border-radius: 20px;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    .tags .active {
+        background: #FFD83B;
+        color: #142C8E;
+        font-weight: bold;
+    }
+
+    /* Product Section */
+    .product-section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: flex-start;
+        padding: 60px;
+        background: linear-gradient(90deg, #fff 50%, #fffde5 100%);
+    }
+
+    .product-card {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        width: 320px;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .product-card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .product-card h3 {
+        font-size: 22px;
+        margin-top: 15px;
+        color: #142C8E;
+    }
+
+    .product-card p {
+        color: #677;
+        margin-bottom: 10px;
+    }
+
+    .price {
+        display: block;
+        font-weight: bold;
+        color: #142C8E;
+        margin-bottom: 10px;
+    }
+
+    .add-btn {
+        background: #142C8E;
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+
+    .label {
+        display: inline-block;
+        background: #f5f5ff;
+        color: #142C8E;
+        margin-top: 10px;
+        padding: 6px 12px;
+        border-radius: 15px;
+        font-size: 13px;
+    }
+
+    .product-image {
+        width: 600px;
+        text-align: center;
+    }
+
+    .product-image h2 {
+        color: #142C8E;
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .product-image img {
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .caption {
+        display: flex;
+        justify-content: space-around;
+        color: #555;
+        font-weight: bold;
+        margin-top: 10px;
+        letter-spacing: 1px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+
+        .hero,
+        .product-section {
+            flex-direction: column;
+            padding: 30px;
+        }
+
+        .hero-text,
+        .hero-image,
+        .product-card,
+        .product-image {
+            width: 100%;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+        }
+    }
+</style>
+
+<body>
+
+    <!-- Top Offer Bar -->
+    <div class="offer-bar">
+        Save 20% on any single item purchase and up to 35% on bundles.
+        <a href="#">Shop Bundles</a>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-left">Menu</div>
+        <div class="logo">Ritual</div>
+        <div class="nav-right">
+            <a href="#">Our Standards</a>
+            <span class="icons">👤 🛒</span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <p class="breadcrumb">SHOP / DAILY HEALTH</p>
+            <h1>Skin Health</h1>
+            <p class="subtext">
+                Aging is an attitude, skincare is a science. Clinically-proven to reduce
+                wrinkles & fine lines in 90 days.†*
+            </p>
+            <div class="tags">
+                <button>All Daily Health</button>
+                <button>Multivitamin & Nutrients</button>
+                <button>Gut Health</button>
+                <button class="active">Skin</button>
+                <button>Relaxation</button>
+                <button>Performance & Recovery</button>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <video poster="https://image.mux.com/H56TOTPxAln55t6Qd3k01ktp02herjc502IjSA7H29pj01c/thumbnail.jpg?time=0"
+                autoplay="" loop="" preload="auto" playsinline="" stream="[object Object]" crossorigin="anonymous"
+                src="blob:https://ritual.com/f9b01561-3e48-4f23-9e3a-5054d4c5a344"
+                style="padding: 0px; margin: 0px; width: 100%; height: 100%; object-fit: cover;"></video>
+        </div>
+    </section>
+
+    <section class="product-section">
+        <div class="product-card">
+            <img src="https://images.ctfassets.net/uuc5ok478nyh/6nefvLCF2DL37PzZyLhmBF/d1380e7a82c3f064880e6c50a4ba42c0/PLP-Product-Tile-SKN.jpg?w=2400&h=1384&q=90&fm=webp"
+                alt="HyaCera">
+            <h3>HyaCera™</h3>
+            <p>Wrinkle Support</p>
+            <span class="price">£54</span>
+            <button class="add-btn">Add</button>
+            <span class="label">Clinically-Proven†</span>
+        </div>
+
+        <div class="product-image">
+            <h2>Clinically-proven results in 90 days.†*</h2>
+            <video poster="https://image.mux.com/OsSz8rtjuO7IiZJpkW6TGgtnicumnKupG5yDDLbVqqo/thumbnail.jpg?time=0"
+                autoplay="" loop="" preload="auto" playsinline="" stream="[object Object]" crossorigin="anonymous"
+                src="blob:https://ritual.com/053014cf-0f7c-453d-ae43-b3dec17dd6a0"
+                style="padding: 0px; margin: 0px; width: 100%; height: 100%; object-fit: cover;"></video>
+            <div class="caption">
+                <span>BEFORE</span>
+                <span>AFTER</span>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
